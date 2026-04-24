@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  /* 🎨 Cores base */
+  --primary: #16a34a;
+  --primary-foreground: #ffffff;
+
+  --secondary: #e5e7eb;
+  --secondary-foreground: #374151;
+
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* 🌙 Dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    --secondary: #1f2937;
+    --secondary-foreground: #e5e7eb;
+
+    --destructive: #ef4444;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+/* 🔹 Utilitários compatíveis com seu Button */
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.text-primary-foreground {
+  color: var(--primary-foreground);
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+.text-secondary-foreground {
+  color: var(--secondary-foreground);
+}
+
+.bg-destructive {
+  background-color: var(--destructive);
+}
+
+.text-destructive-foreground {
+  color: var(--destructive-foreground);
+}
+
+/* 🧠 Estados (importante para UX) */
+
+.hover\:bg-primary\/90:hover {
+  filter: brightness(0.9);
+}
+
+.hover\:bg-secondary\/80:hover {
+  filter: brightness(0.95);
+}
+
+.hover\:bg-destructive\/90:hover {
+  filter: brightness(0.9);
+}
+
+.focus\:ring-primary:focus {
+  --tw-ring-color: var(--primary);
+}
+
+/* 🌍 Base */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
